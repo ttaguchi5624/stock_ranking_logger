@@ -3931,3 +3931,16 @@
 2026-12-15 15:30:48,575 - INFO - NASDAQ API からデータを取得中 (curl使用)...
 2026-12-15 15:31:48,591 - ERROR - curl コマンドの実行に失敗しました: Command '['curl', '-s', '--max-time', '60', 'https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=25&offset=0&download=true', '-H', 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', '-H', 'Accept: application/json', '-H', 'Origin: https://www.nasdaq.com', '-H', 'Referer: https://www.nasdaq.com/']' returned non-zero exit status 28.
 2026-12-15 15:31:48,591 - ERROR - データの取得に失敗しました。
+2026-12-15 15:32:27,508 - INFO - ==================================================
+2026-12-15 15:32:27,508 - INFO -   米国株ランキング 自動取得ロガー
+2026-12-15 15:32:27,508 - INFO - ==================================================
+2026-12-15 15:32:27,508 - INFO - 米国市場日付: 2026/12/14 (EST)
+2026-12-15 15:32:27,526 - INFO - NASDAQ API からデータを取得中 (curl使用)...
+2026-12-15 15:32:29,036 - INFO - APIの列: ['country', 'industry', 'ipoyear', 'lastsale', 'marketCap', 'name', 'netchange', 'pctchange', 'sector', 'symbol', 'url', 'volume']
+2026-12-15 15:32:29,052 - INFO - 7322 件のデータを取得しました。
+2026-12-15 15:32:29,063 - INFO - データを stock_rankings_log.txt に保存しました。
+2026-12-15 15:32:29,063 - INFO - --------------------------------------------------
+2026-12-15 15:32:29,063 - INFO - 検証: 総取得数 7322
+2026-12-15 15:32:29,065 - INFO - 検証: sector が N/A の銘柄 778 件 (10.6%)  ← 高すぎるならキー名を要確認
+2026-12-15 15:32:29,065 - INFO - 検証: 検出セクター ['Basic Materials', 'Consumer Discretionary', 'Consumer Staples', 'Energy', 'Finance', 'Health Care', 'Industrials', 'Miscellaneous', 'Real Estate', 'Technology', 'Telecommunications', 'Utilities']
+2026-12-15 15:32:29,065 - INFO - --------------------------------------------------
