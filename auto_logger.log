@@ -3995,3 +3995,10 @@
 2026-12-17 01:53:23,814 - INFO - ==================================================
 2026-12-17 01:53:23,814 - INFO - 米国市場日付: 2026/12/16 (EST)
 2026-12-17 01:53:23,828 - INFO - 既に本日のデータは記録済みです。
+2026-12-18 00:50:38,905 - INFO - ==================================================
+2026-12-18 00:50:38,905 - INFO -   米国株ランキング 自動取得ロガー
+2026-12-18 00:50:38,905 - INFO - ==================================================
+2026-12-18 00:50:38,905 - INFO - 米国市場日付: 2026/12/17 (EST)
+2026-12-18 00:50:38,919 - INFO - NASDAQ API からデータを取得中 (curl使用)...
+2026-12-18 00:50:39,090 - ERROR - curl コマンドの実行に失敗しました: Command '['curl', '-s', '--max-time', '60', 'https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=25&offset=0&download=true', '-H', 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', '-H', 'Accept: application/json', '-H', 'Origin: https://www.nasdaq.com', '-H', 'Referer: https://www.nasdaq.com/']' returned non-zero exit status 92.
+2026-12-18 00:50:39,090 - ERROR - データの取得に失敗しました。
