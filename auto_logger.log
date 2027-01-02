@@ -4226,3 +4226,10 @@
 2027-01-02 02:06:01,044 - INFO - NASDAQ API からデータを取得中 (curl使用)...
 2027-01-02 02:06:01,103 - ERROR - curl コマンドの実行に失敗しました: Command '['curl', '-s', '--max-time', '60', 'https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=25&offset=0&download=true', '-H', 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', '-H', 'Accept: application/json', '-H', 'Origin: https://www.nasdaq.com', '-H', 'Referer: https://www.nasdaq.com/']' returned non-zero exit status 92.
 2027-01-02 02:06:01,103 - ERROR - データの取得に失敗しました。
+2027-01-02 02:09:06,347 - INFO - ==================================================
+2027-01-02 02:09:06,347 - INFO -   米国株ランキング 自動取得ロガー
+2027-01-02 02:09:06,347 - INFO - ==================================================
+2027-01-02 02:09:06,347 - INFO - 米国市場日付: 2027/01/01 (EST)
+2027-01-02 02:09:06,362 - INFO - NASDAQ API からデータを取得中 (curl使用)...
+2027-01-02 02:09:06,405 - ERROR - curl コマンドの実行に失敗しました: Command '['curl', '-s', '--max-time', '60', 'https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=25&offset=0&download=true', '-H', 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', '-H', 'Accept: application/json', '-H', 'Origin: https://www.nasdaq.com', '-H', 'Referer: https://www.nasdaq.com/']' returned non-zero exit status 92.
+2027-01-02 02:09:06,405 - ERROR - データの取得に失敗しました。
